@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- Calculadora -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+
+
+
+
+    <!-- Display -->
+        <TextView
+            android:id="@+id/textResultado"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:gravity="end|bottom"
+            android:text="0"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:textColor="#FFF0FA"
+            android:padding="16dp"
+
+
+            />
+
+
+        <!-- Teclado -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:layout_marginTop="10dp">
+
+        <!-- Linha 1 -->
+        <Button
+            android:id="@+id/btnAC"
+            style="@style/BotaoCinzaClaro"
+            android:text="AC"/>
+
+        <Button
+            android:id="@+id/btnBob"
+            style="@style/BotaoCinzaClaro"
+            android:text="B"/>
+
+        <Button
+            android:id="@+id/btnStuart"
+            style="@style/BotaoCinzaClaro"
+            android:text="S"/>
+
+        <Button
+            android:id="@+id/btnDividir"
+            style="@style/BotaoLaranja"
+            android:text="÷"/>
+
+        <!-- Linha 2 -->
+        <Button
+            android:id="@+id/btn7"
+            style="@style/BotaoNumero"
+            android:text="7"/>
+
+        <Button
+            android:id="@+id/btn8"
+            style="@style/BotaoNumero"
+            android:text="8"/>
+
+        <Button
+            android:id="@+id/btn9"
+            style="@style/BotaoNumero"
+            android:text="9"/>
+
+        <Button
+            android:id="@+id/btnMultiplicar"
+            style="@style/BotaoLaranja"
+            android:text="×"/>
+
+        <!-- Linha 3 -->
+        <Button android:id="@+id/btn4" style="@style/BotaoNumero" android:text="4"/>
+        <Button android:id="@+id/btn5" style="@style/BotaoNumero" android:text="5"/>
+        <Button android:id="@+id/btn6" style="@style/BotaoNumero" android:text="6"/>
+        <Button android:id="@+id/btnMenos" style="@style/BotaoLaranja" android:text="-"/>
+
+        <!-- Linha 4 -->
+        <Button android:id="@+id/btn1" style="@style/BotaoNumero" android:text="1"/>
+        <Button android:id="@+id/btn2" style="@style/BotaoNumero" android:text="2"/>
+        <Button android:id="@+id/btn3" style="@style/BotaoNumero" android:text="3"/>
+        <Button android:id="@+id/btnMais" style="@style/BotaoLaranja" android:text="+"/>
+
+        <!-- Linha 5 -->
+        <Button
+            android:id="@+id/btn0"
+            style="@style/BotaoNumero"
+            android:text="0"
+            android:layout_columnSpan="2"
+            android:layout_gravity="fill_horizontal"/>
+
+        <Button
+            android:id="@+id/btnVirgula"
+            style="@style/BotaoNumero"
+            android:text=","/>
+
+        <Button
+            android:id="@+id/btnIgual"
+            style="@style/BotaoLaranja"
+            android:text="="/>
+
+
+    </GridLayout>
+
+</LinearLayout>
+    <!-- IMAGEM SOBREPOSTA -->
+    <ImageView
+        android:id="@+id/imgBob"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:src="@drawable/bob"
+        android:visibility="gone"
+        android:elevation="10dp"/>
+    <ImageView
+        android:id="@+id/imgStuart"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:src="@drawable/stuart"
+        android:visibility="gone"
+        android:elevation="10dp"/>
+</FrameLayout>
